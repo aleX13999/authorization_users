@@ -1,0 +1,9 @@
+.title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.link-underline {
+    text-decoration: underline white !important;
+}
