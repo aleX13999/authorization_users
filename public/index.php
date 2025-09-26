@@ -31,6 +31,6 @@ switch ($route) {
         break;
 
     default:
-        echo $uri;
+        require '404.php';
         break;
 }
